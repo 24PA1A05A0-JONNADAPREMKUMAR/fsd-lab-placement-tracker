@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+  <h2>Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="auth-body">
+
+  <div class="auth-card" style="width: 500px;">
+    
+    <h3>Applications</h3>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search..." oninput="render()">
+
+      <select id="filter" onchange="render()">
+        <option value="">All</option>
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Selected">Selected</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+
+      <button onclick="location.href='addApplication.html'">
+        Add Application
+      </button>
+    </div>
+
+    <div class="stats">
+      <div>Total: <span id="total">0</span></div>
+      <div>Selected: <span id="selected">0</span></div>
+    </div>
+
+    <div id="list" class="list"></div>
+
+  </div>
+
+</div>
+
+<script src="../js/script.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

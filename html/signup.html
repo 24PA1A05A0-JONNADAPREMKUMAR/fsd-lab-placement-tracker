@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="auth-body">
+
+<form class="auth-card" onsubmit="signup(event)">
+  <h2>Create Account</h2>
+
+<input type="email" id="newUser" placeholder="Enter Email" required>
+  <div class="password-box">
+   <input type="password" id="newPass" placeholder="Password" required>
+   <span onclick="togglePassword('newPass')">👁️</span>
+  </div>
+
+  <button type="submit">Signup</button>
+
+  <p>Already user? <a class="link-btn" href="login.html">Login</a></p>
+</form>
+
+<script src="../js/auth.js"></script>
+</body>
+</html>
